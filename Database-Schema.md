@@ -28,11 +28,22 @@
 ## `reviews`
 **column name**       | **data type** | **details**
 ------------------|-----------|----------------------
-`id`              | integer   | not null
-`user_id`         | integer   | not null
-`restaurant_id`   | integer   | not null
+`id`              | integer   | not null, primary key
+`user_id`         | integer   | not null, indexed, foreign key
+`restaurant_id`   | integer   | not null, indexed, foreign key
 `body`            | string    | not null
 `title`           | string    | not null
 `rating`          | integer   | not null
+`create_at`       | datetime  | not null
+`updated_at`      | datetime  | not null
+
+## `reservations`
+**column name**       | **data type** | **details**
+------------------|-----------|----------------------
+`id`              | integer   | not null, primary key
+`user_id`         | integer   | not null, indexed, foreign key
+`restaurant_id`   | integer   | not null, indexed, foreign key
+`time`            | datetime  | not null
+`party_size`      | integer   | not null
 `create_at`       | datetime  | not null
 `updated_at`      | datetime  | not null
