@@ -1,6 +1,6 @@
 ## Backend Routes
 ### `users`
-+ `GET /api/users` - returns the user information for the User search feature
++ `GET /api/users/:id` - look up the user
 + `POST /api/users` - sign up
 
 ### `session`
@@ -8,11 +8,14 @@
 + `DELETE /api/session` - signs out a signed in user
 
 ### `restaurants`
-+ `POST /api/restaurants` - sign up a restaurant
-+ `GET /api/restaurants` - returns a restaurant
++ `GET /api/restaurants` - returns a list of restaurants
 + `GET /api/restaurants/:id` - returns a specific restaurant
-+ `DELETE /api/restaurants/:id` - remove a restaurant
 
-### `ratings`
-+ `POST /api/ratings` - rate a restaurant
-+ `DELETE /api/ratings` - remove rating from restaurant
+### `reviews`
++ `POST /api/reviews` - rate a restaurant
++ `DELETE /api/reviews` - remove rating from restaurant
+
+### `reservations`
++ `POST /api/reservations` - make a reservation with a restaurant
++ `DELETE /api/reservations/:id` - remove a reservation with a restaurant
++ `UPDATE /api/reservations/:id` - update a reservation with a restaurant
